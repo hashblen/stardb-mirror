@@ -13749,7 +13749,7 @@
     "description": "Complete all of Crowe and Hobble's commissions in \"Crowfeather Archives.\"",
     "currency": 5,
     "hidden": false,
-    "version": "3.4",
+    "version": "3.3",
     "gacha": false,
     "timegated": null,
     "missable": false,
