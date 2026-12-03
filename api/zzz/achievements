@@ -1249,10 +1249,11 @@
     "description": "Reach Trust Lv. 4 with Eldreda.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -1263,10 +1264,11 @@
     "description": "Reach Trust Lv. 4 with Lindverne.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -1277,10 +1279,11 @@
     "description": "Reach Trust Lv. 4 with Dracaene.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -1291,10 +1294,11 @@
     "description": "Establish a partnership with Robin.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -1305,10 +1309,11 @@
     "description": "Establish a partnership with Kafka.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -1971,6 +1976,21 @@
     "currency": 20,
     "hidden": true,
     "version": "3.3",
+    "gacha": false,
+    "timegated": null,
+    "missable": false,
+    "impossible": false,
+    "arcade": false
+  },
+  {
+    "id": 1005041,
+    "series": 1005,
+    "series_name": "Phaethon's Story",
+    "name": "Sunseeker Sings the Dawn",
+    "description": "Complete \"The Finality of the Day\" in Phaethon's Story.",
+    "currency": 20,
+    "hidden": true,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
@@ -3452,10 +3472,11 @@
     "description": "Complete all story commissions in \"Lost in a Theatrical Dream.\"",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -3466,10 +3487,11 @@
     "description": "Obtain an S+ Rank at least once in \"Illumination Freeze Frame\" Reshoots.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -3480,10 +3502,11 @@
     "description": "Obtain S Rank in all stages of \"Silver Screen Rehearsal\" on Hard mode.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -3494,10 +3517,11 @@
     "description": "Redeem everything in \"On-Set Bloopers.\"",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -3933,10 +3957,11 @@
     "description": "Reply to the Inter-Knot post \"Remember those hounds that used to watch movies with you back in the day?\"",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -5912,10 +5937,11 @@
     "description": "When fighting {0}, use Defensive Assist to break all Creator Ritual Swords on the field.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -5987,10 +6013,11 @@
     "description": "When fighting {0}, use Defensive Assist and Dodge Counter to counter all four hits of a Spirit Whisper attack successfully.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -6001,10 +6028,11 @@
     "description": "Use Defensive Assist to disarm the weapon in {0}'s left hand while they are dual-wielding.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -8246,10 +8274,11 @@
     "description": "Successfully extract all Agent Bangboo dolls.",
     "currency": 10,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -8260,10 +8289,11 @@
     "description": "Reach Decryption & Computing Center Lv. 4.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -8274,10 +8304,11 @@
     "description": "Successfully extract from Darkwater Research Center after the security level reaches one or higher.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -8288,10 +8319,11 @@
     "description": "Search containers and grab supplies before the area gets locked down by an EMP.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -8302,10 +8334,11 @@
     "description": "In a Rally mode investigation, successfully traverse a cross-zone fissure once.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -8316,10 +8349,11 @@
     "description": "Use Alter Skill: Break to shatter a Cacophony barrier 1 time and open the blocked door.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -8330,10 +8364,11 @@
     "description": "In the Hound Showdown, successfully defeat The Hound - Ulidim once.",
     "currency": 10,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -8344,10 +8379,11 @@
     "description": "Enter the top floor of the manor area of the Darkwater Research Center for the first time.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -9980,10 +10016,11 @@
     "description": "Reach 100% exploration progress for Fragmented Booastrum.",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -9994,10 +10031,11 @@
     "description": "Decode the Torn Picture Book Page in Fragmented Booastrum",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
     "arcade": false
   },
   {
@@ -13179,6 +13217,21 @@
     "arcade": false
   },
   {
+    "id": 4005005,
+    "series": 4005,
+    "series_name": "Throne Quarter",
+    "name": "Cross-Universe Collaboration",
+    "description": "Take a photo of Robin and Astra Yao together.",
+    "currency": 5,
+    "hidden": true,
+    "version": "3.4",
+    "gacha": false,
+    "timegated": null,
+    "missable": false,
+    "impossible": false,
+    "arcade": false
+  },
+  {
     "id": 4006001,
     "series": 4006,
     "series_name": "Roscaelifer",
@@ -13696,6 +13749,7 @@
     "description": "Complete all of Crowe and Hobble's commissions in \"Crowfeather Archives.\"",
     "currency": 5,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
@@ -13710,10 +13764,71 @@
     "description": "Collect all the missing pages of the Pixel Fairy Tale and complete all of Kabka's commissions.",
     "currency": 20,
     "hidden": false,
+    "version": "3.4",
     "gacha": false,
     "timegated": null,
     "missable": false,
-    "impossible": true,
+    "impossible": false,
+    "arcade": false
+  },
+  {
+    "id": 4006037,
+    "series": 4006,
+    "series_name": "Roscaelifer",
+    "name": "Life on the Boo-oard",
+    "description": "Complete the commission \"The Best Rivals, The Greatest Partners.\"",
+    "currency": 5,
+    "hidden": true,
+    "version": "3.4",
+    "gacha": false,
+    "timegated": null,
+    "missable": false,
+    "impossible": false,
+    "arcade": false
+  },
+  {
+    "id": 4006038,
+    "series": 4006,
+    "series_name": "Roscaelifer",
+    "name": "Rain, Not Just From the Sky",
+    "description": "Complete commission \"'I'm Hoping for Rain.'\"",
+    "currency": 5,
+    "hidden": true,
+    "version": "3.4",
+    "gacha": false,
+    "timegated": null,
+    "missable": false,
+    "impossible": false,
+    "arcade": false
+  },
+  {
+    "id": 4006039,
+    "series": 4006,
+    "series_name": "Roscaelifer",
+    "name": "Whose Wittle Kitty Kat Are You?",
+    "description": "Stumble upon a mysterious little cat in the garden on the basement floor of Amber Hall.",
+    "currency": 5,
+    "hidden": true,
+    "version": "3.4",
+    "gacha": false,
+    "timegated": null,
+    "missable": false,
+    "impossible": false,
+    "arcade": false
+  },
+  {
+    "id": 4006040,
+    "series": 4006,
+    "series_name": "Roscaelifer",
+    "name": "Look, the Seed has Already Bloomed",
+    "description": "Investigate the statue in the Upper Sanctum.",
+    "currency": 5,
+    "hidden": true,
+    "version": "3.4",
+    "gacha": false,
+    "timegated": null,
+    "missable": false,
+    "impossible": false,
     "arcade": false
   },
   {
