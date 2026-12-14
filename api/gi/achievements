@@ -9039,6 +9039,18 @@
     "impossible": false
   },
   {
+    "id": 81757,
+    "series": 0,
+    "series_name": "Wonders of the World",
+    "name": "The Tsaritsa's Chess Game",
+    "description": "Complete \"Secret Tsarist Assignment: Part III.\"",
+    "currency": 5,
+    "hidden": false,
+    "gacha": false,
+    "missable": false,
+    "impossible": true
+  },
+  {
     "id": 82008,
     "series": 0,
     "series_name": "Wonders of the World",
@@ -26938,7 +26950,7 @@
   {
     "id": 80504,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Continental Explorer: Snow Blanketed Nation (I)",
     "description": "Light up the maps of Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak in the Snezhnaya region.",
     "currency": 5,
@@ -26951,7 +26963,7 @@
   {
     "id": 80505,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Across the Icebound Snowscape (I)",
     "description": "Unlock all Teleport Waypoints in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak in the Snezhnaya region.",
     "currency": 5,
@@ -26964,7 +26976,7 @@
   {
     "id": 80506,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Sanctuary Pilgrim: Snow Blanketed Nation (I)",
     "description": "Unlock all Shrines of Depths in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak in the Snezhnaya region.",
     "currency": 10,
@@ -26977,7 +26989,7 @@
   {
     "id": 80507,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Pale and Lucent as Ice",
     "description": "Upgrade the Statues of The Seven in Snezhnaya to their maximum level.",
     "currency": 20,
@@ -26990,7 +27002,7 @@
   {
     "id": 80508,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Bounty of the Shadow Realm: Snow Blanketed Nation (I)",
     "description": "Unlock all Shadow Realm treasure vaults in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak in the Snezhnaya region.",
     "currency": 10,
@@ -27003,7 +27015,7 @@
   {
     "id": 80509,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "The Tundra Will Guide You Home (I)",
     "description": "Follow 3 Seelies in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak to their Seelie Courts.",
     "currency": 5,
@@ -27016,7 +27028,7 @@
   {
     "id": 80510,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "The Tundra Will Guide You Home (I)",
     "description": "Follow 5 Seelies in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak to their Seelie Courts.",
     "currency": 10,
@@ -27029,7 +27041,7 @@
   {
     "id": 80511,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "The Tundra Will Guide You Home (I)",
     "description": "Follow 10 Seelies in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak to their Seelie Courts.",
     "currency": 20,
@@ -27042,7 +27054,7 @@
   {
     "id": 80512,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Glacial Treasure Hunter (I)",
     "description": "Open 65 chests in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak.",
     "currency": 5,
@@ -27055,7 +27067,7 @@
   {
     "id": 80513,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Glacial Treasure Hunter (I)",
     "description": "Open 130 chests in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak.",
     "currency": 10,
@@ -27068,7 +27080,7 @@
   {
     "id": 80514,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Glacial Treasure Hunter (I)",
     "description": "Open 260 chests in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak.",
     "currency": 20,
@@ -27081,7 +27093,7 @@
   {
     "id": 80515,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Chillwinter Adventurer (I)",
     "description": "Complete 6 Open World Time Trial Challenges in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak.",
     "currency": 5,
@@ -27094,7 +27106,7 @@
   {
     "id": 80516,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Chillwinter Adventurer (I)",
     "description": "Complete 12 Open World Time Trial Challenges in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak.",
     "currency": 10,
@@ -27107,7 +27119,7 @@
   {
     "id": 80517,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Chillwinter Adventurer (I)",
     "description": "Complete 24 Open World Time Trial Challenges in Everfrozen Earth, Volkodlak Tundra, Flamefeather Valley, White Birch Snowgrave, and Fellfrost Peak.",
     "currency": 20,
@@ -27120,7 +27132,7 @@
   {
     "id": 80518,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Ladder of Love",
     "description": "Complete \"Hesperides of Love and Hate.\"",
     "currency": 10,
@@ -27133,7 +27145,7 @@
   {
     "id": 80519,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Gather for Everlasting Happiness",
     "description": "Complete \"In the Dwelling of Life.\"",
     "currency": 10,
@@ -27146,7 +27158,7 @@
   {
     "id": 80520,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "A Thousand Affections Caught in a Sigh",
     "description": "Stop the \"Primordial Human\" from turning the world into a courtyard untouched by love or sorrow.",
     "currency": 10,
@@ -27159,7 +27171,7 @@
   {
     "id": 80521,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Birth of the Singer in the Shell",
     "description": "Reach maximum Construction Level at the \"Meeting Point: Tidesong Cavern.\"",
     "currency": 5,
@@ -27172,7 +27184,7 @@
   {
     "id": 80522,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Hunt for Your Worth in the Waking World",
     "description": "Reach maximum Construction Level at the \"Meeting Point: Huntsman's Cabin.\"",
     "currency": 5,
@@ -27185,7 +27197,7 @@
   {
     "id": 80523,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Glorification of the Chosen One",
     "description": "Reach maximum Construction Level at the \"Meeting Point: The Korolevskiy Theater.\"",
     "currency": 5,
@@ -27198,7 +27210,7 @@
   {
     "id": 80529,
     "series": 69,
-    "series_name": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "name": "Open Your Eyelids Lulled by Night",
     "description": "Complete the restoration of Rankova Zorya.",
     "currency": 5,
@@ -27211,7 +27223,7 @@
   {
     "id": 86092,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "Continental Explorer: Snow Blanketed Nation (II)",
     "description": "Light up the maps of Novokitezhgrad and Wingspan Peak in Snezhnaya.",
     "currency": 5,
@@ -27224,7 +27236,7 @@
   {
     "id": 86093,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "Across the Icebound Snowscape (II)",
     "description": "Unlock all Teleport Waypoints in Novokitezhgrad and Wingspan Peak within the Snezhnaya region.",
     "currency": 5,
@@ -27237,7 +27249,7 @@
   {
     "id": 86094,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "Sanctuary Pilgrim: Snow Blanketed Nation (II)",
     "description": "Unlock all the Shrines of Depths in the following areas in Snezhnaya: Novokitezhgrad and Wingspan Peak.",
     "currency": 10,
@@ -27250,7 +27262,7 @@
   {
     "id": 86095,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "Bounty of the Shadow Realm: Snow Blanketed Nation (II)",
     "description": "Unlock all Shadow Realm treasure vaults in Novokitezhgrad and Wingspan Peak in the Snezhnaya region.",
     "currency": 10,
@@ -27263,7 +27275,7 @@
   {
     "id": 86096,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "The Tundra Will Guide You Home (II)",
     "description": "Follow 4 Seelie in Novokitezhgrad and Wingspan Peak to their Seelie Courts.",
     "currency": 5,
@@ -27276,7 +27288,7 @@
   {
     "id": 86097,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "The Tundra Will Guide You Home (II)",
     "description": "Follow 9 Seelie in Novokitezhgrad and Wingspan Peak to their Seelie Courts.",
     "currency": 10,
@@ -27289,7 +27301,7 @@
   {
     "id": 86098,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "The Tundra Will Guide You Home (II)",
     "description": "Follow 18 Seelie in Novokitezhgrad and Wingspan Peak to their Seelie Courts.",
     "currency": 20,
@@ -27302,7 +27314,7 @@
   {
     "id": 86099,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "Glacial Treasure Hunter (II)",
     "description": "Open 45 chests in Novokitezhgrad and Wingspan Peak.",
     "currency": 5,
@@ -27315,7 +27327,7 @@
   {
     "id": 86100,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "Glacial Treasure Hunter (II)",
     "description": "Open 90 chests in Novokitezhgrad and Wingspan Peak.",
     "currency": 10,
@@ -27328,7 +27340,7 @@
   {
     "id": 86101,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "Glacial Treasure Hunter (II)",
     "description": "Open 180 chests in Novokitezhgrad and Wingspan Peak.",
     "currency": 20,
@@ -27341,7 +27353,7 @@
   {
     "id": 86102,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "Chillwinter Adventurer (II)",
     "description": "Complete 3 Open World Time Trial Challenges in Novokitezhgrad and Wingspan Peak.",
     "currency": 5,
@@ -27354,7 +27366,7 @@
   {
     "id": 86103,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "Chillwinter Adventurer (II)",
     "description": "Complete 7 Open World Time Trial Challenges in Novokitezhgrad and Wingspan Peak.",
     "currency": 10,
@@ -27367,7 +27379,7 @@
   {
     "id": 86104,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "Chillwinter Adventurer (II)",
     "description": "Complete 14 Open World Time Trial Challenges in Novokitezhgrad and Wingspan Peak.",
     "currency": 20,
@@ -27380,7 +27392,7 @@
   {
     "id": 86105,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "We Shall Not Rise Again, Nor See Each Other",
     "description": "Witness the end of Grand Duke Alvis of the Domovoy and his daughter Thrud.",
     "currency": 10,
@@ -27393,7 +27405,7 @@
   {
     "id": 86106,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "The Kantharos Runs Deep",
     "description": "Reach maximum Construction Level at the \"Meeting Point: Teplo Oasis.\"",
     "currency": 5,
@@ -27406,7 +27418,7 @@
   {
     "id": 86107,
     "series": 73,
-    "series_name": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "series_name": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "name": "Echoes in Black",
     "description": "Reach maximum Construction Level at the \"Meeting Point: Royal Railway Transport Bureau.\"",
     "currency": 5,
